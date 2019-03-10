@@ -26,6 +26,9 @@ __TOC__
 
 === Тижневий звіт №3 ===
 * Знайшов деякі API, для потрібних даних
+** http://astronomyapi.org/
+** https://lguerriero.opendatasoft.com/explore/dataset/catalogue-de-messier/api/
+** https://scivision.github.io/pymap3d/sidereal.html
 * Почав читати документацію до них
 * Описав функціональні можливості системи
 
