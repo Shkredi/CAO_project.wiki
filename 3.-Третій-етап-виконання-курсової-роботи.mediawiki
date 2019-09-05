@@ -9,14 +9,14 @@ Class ObservObject
 
 Fields:
 
-# typ: str - type
-# name: str - name
-# r_a: float - right ascension
-# decl: float - declination
-# mag: float - magnitude
-# con: str - constellation
-# rise: float - rising time
-# set: float - seting time
+* typ: str - type
+* name: str - name
+* r_a: float - right ascension
+* decl: float - declination
+* mag: float - magnitude
+* con: str - constellation
+* rise: float - rising time
+* set: float - seting time
 
 Methods:
-# calc_time(list, list, int): float, float - calculate rising and seting time
+* calc_time(list, list, int): float, float - calculate rising and seting time
